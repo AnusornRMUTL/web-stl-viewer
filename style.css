@@ -1,0 +1,15 @@
+*{box-sizing:border-box;font-family:Segoe UI, Roboto, Arial, sans-serif}
+html,body,#container{height:100%;margin:0}
+body{display:flex}
+#container{flex:1;position:relative;background:#111}
+#ui{position:absolute;left:12px;top:12px;z-index:10;color:#eee;max-width:320px}
+.row{margin-bottom:8px}
+.small{font-size:12px;opacity:0.9}
+.btn{background:#2b2b2b;border:1px solid #444;color:#fff;padding:8px 10px;border-radius:6px;cursor:pointer;margin-right:6px}
+.btn input{display:none}
+.view{background:#3a6}
+.toggle-debug{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:#ddd;user-select:none;cursor:pointer}
+.toggle-debug input{width:14px;height:14px;cursor:pointer}
+#info{margin-top:6px;font-size:13px;padding:8px;background:rgba(0,0,0,0.35);border-radius:6px}
+/* make canvas fill container */
+canvas{display:block}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>STL Viewer - 3D Printer Bed 20x20 cm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ui">
+    <div class="row">
+      <label class="btn">อัปโหลดไฟล์ STL
+        <input id="fileInput" type="file" accept=".stl" />
+      </label>
+      <button id="fitBtn" class="btn">Fit to bed</button>
+      <button id="resetBtn" class="btn">Reset view</button>
+    </div>
+    <div class="row">
+      <button class="btn view" data-view="top">Top</button>
+      <button class="btn view" data-view="front">Front</button>
+      <button class="btn view" data-view="side">Side</button>
+      <button class="btn view" data-view="iso">Isometric</button>
+    </div>
+    <div class="row small">คลิกโมเดลเพื่อเลือก / ใช้ mouse หรือ touch หมุน และ pinch เพื่อซูม</div>
+    <div class="row">
+      <label class="toggle-debug">
+        <input id="debugToggle" type="checkbox" />
+        Show debug log
+      </label>
+    </div>
+    <div id="info">ไม่มีโมเดล</div>
+  </div>
+  <div id="container"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
